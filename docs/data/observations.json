@@ -121,8 +121,14 @@
     "m5trend": "UP",
     "h1trend": "UP",
     "reason": "Beide tijdframes bevestigen EMA20/50-trend; uitsluitend onderzoeksrichting.",
-    "state": "pending",
-    "evaluation": null,
+    "state": "evaluated",
+    "evaluation": {
+      "at_utc": "2026-12-01T13:15:00.000Z",
+      "end_close": 3664.493,
+      "move_usd_per_oz": 2.934,
+      "directional_move_usd_per_oz": 2.934,
+      "note": "Alleen koersverandering, zonder uitvoerbaarheid, spread, slippage en financieringskosten."
+    },
     "disclaimer": "Prospectieve OHLC-koersmeting; geen BID/ASK-trade of netto-P&L."
   }
 ]
