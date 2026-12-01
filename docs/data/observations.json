@@ -108,5 +108,21 @@
       "note": "Alleen koersverandering, zonder uitvoerbaarheid, spread, slippage en financieringskosten."
     },
     "disclaimer": "Prospectieve OHLC-koersmeting; geen BID/ASK-trade of netto-P&L."
+  },
+  {
+    "id": "xau-2026-12-01",
+    "date": "2026-12-01",
+    "observed_at_utc": "2026-12-01T12:11:35.345Z",
+    "model": "tc-ema20-ema50-mtf-indicative-v1",
+    "signal": "BUY",
+    "price_close": 3661.559,
+    "last_m5_close_utc": "2026-12-01T12:10:00.000Z",
+    "last_h1_close_utc": "2026-12-01T12:00:00.000Z",
+    "m5trend": "UP",
+    "h1trend": "UP",
+    "reason": "Beide tijdframes bevestigen EMA20/50-trend; uitsluitend onderzoeksrichting.",
+    "state": "pending",
+    "evaluation": null,
+    "disclaimer": "Prospectieve OHLC-koersmeting; geen BID/ASK-trade of netto-P&L."
   }
 ]
