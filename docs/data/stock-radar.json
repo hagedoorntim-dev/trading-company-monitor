@@ -1,48 +1,28 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-02T14:08:19.387Z",
-  "market_date_ny": "2026-12-02",
+  "generated_at_utc": "2026-12-04T13:58:17.407Z",
+  "market_date_ny": "2026-12-04",
   "source": "StockAnalysis.com (openbare premarket-pagina, geen brokerfeed)",
   "source_url": "https://stockanalysis.com/markets/premarket/",
   "status": "ok",
   "candidates": [
     {
-      "ticker": "GTLB",
-      "name": "GitLab Inc.",
+      "ticker": "TTD",
+      "name": "The Trade Desk, Inc.",
       "direction": "LONG-WATCH",
-      "gap_pct": 25.08,
-      "premarket_price": 59.5,
-      "premarket_volume": 165922,
-      "market_cap": 7930000000,
+      "gap_pct": 15.49,
+      "premarket_price": 17.07,
+      "premarket_volume": 1397758,
+      "market_cap": 6990000000,
       "tech": false,
-      "score": 55,
+      "score": 67,
       "signal": "WACHTEN",
       "spread_verified": false,
       "news_verified": false,
       "news": {
-        "headline": "GitLab Inc. (GTLB) Q3 Earnings and Revenues Beat Estimates - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWjI2anc0Y0YxQXdYV2lWZmhMSlZMSm1RQy1RM19QUnBKMHJDNWxwZWdURUJhRFdjczhvSDVkajhRdWVnU3UyOHNQR21vWVhjNlM4RV9xX3dPbkJLV281S3o2bm5EZVI3aTJVLWlnQ1I4dlF4UnM5NVBHb2IzLUZqVkhGdGRkZ0o4QjE3TXlIaXhvQnNJY0RN?oc=5",
-        "published_at_utc": "2026-12-01T21:25:03.000Z",
-        "verified": false
-      }
-    },
-    {
-      "ticker": "ALAB",
-      "name": "Astera Labs, Inc.",
-      "direction": "SHORT-WATCH",
-      "gap_pct": -11.85,
-      "premarket_price": 199.5,
-      "premarket_volume": 81729,
-      "market_cap": 39560000000,
-      "tech": false,
-      "score": 49,
-      "signal": "WACHTEN",
-      "spread_verified": false,
-      "news_verified": false,
-      "news": {
-        "headline": "Astera Labs, Inc. (ALAB) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNaW9uT3Z1UEtwai02cTFhTk5TTDU2WlA5UTRxWnAzTlR1cW5md1c5VDlWYnh3NE55cE9DV0U2UjV2Z2plMjJtQzZGVWViNE9BVEE?oc=5",
-        "published_at_utc": "2026-12-02T09:16:25.000Z",
+        "headline": "The Trade Desk, Inc. (TTD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fMlRzOUdKLTNVbm8zRU5lZ3NFZ09FdGkzaFRRZVAxTUZTZWJOVm5jTFA1SnBGS2lxeFk3OXM2dVh4Ym5OR09xZ2s3UHRhUEpq?oc=5",
+        "published_at_utc": "2026-12-03T12:01:16.000Z",
         "verified": false
       }
     }
