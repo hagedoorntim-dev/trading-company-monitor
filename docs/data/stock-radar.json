@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-04T13:58:17.407Z",
-  "market_date_ny": "2026-12-04",
+  "generated_at_utc": "2026-12-07T14:10:06.410Z",
+  "market_date_ny": "2026-12-07",
   "source": "StockAnalysis.com (openbare premarket-pagina, geen brokerfeed)",
   "source_url": "https://stockanalysis.com/markets/premarket/",
   "status": "ok",
   "candidates": [
     {
-      "ticker": "TTD",
-      "name": "The Trade Desk, Inc.",
-      "direction": "LONG-WATCH",
-      "gap_pct": 15.49,
-      "premarket_price": 17.07,
-      "premarket_volume": 1397758,
-      "market_cap": 6990000000,
+      "ticker": "BHF",
+      "name": "Brighthouse Financial, Inc.",
+      "direction": "SHORT-WATCH",
+      "gap_pct": -16.06,
+      "premarket_price": 36.75,
+      "premarket_volume": 307252,
+      "market_cap": 2520000000,
       "tech": false,
-      "score": 67,
+      "score": 58,
       "signal": "WACHTEN",
       "spread_verified": false,
       "news_verified": false,
       "news": {
-        "headline": "The Trade Desk, Inc. (TTD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fMlRzOUdKLTNVbm8zRU5lZ3NFZ09FdGkzaFRRZVAxTUZTZWJOVm5jTFA1SnBGS2lxeFk3OXM2dVh4Ym5OR09xZ2s3UHRhUEpq?oc=5",
-        "published_at_utc": "2026-12-03T12:01:16.000Z",
+        "headline": "Brighthouse Financial (BHF) Stock Chart - Stock Titan",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FODFJUm42WDFuc3czWm53TGhUUFozOWRQcU45WFdQVk1XZXBYMFV4d1VVam5kQ3czZnBlTTZFRFBsWHVucEFmZFhjaEFhWWM?oc=5",
+        "published_at_utc": "2026-12-07T06:33:18.000Z",
         "verified": false
       }
     }
