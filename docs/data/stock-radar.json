@@ -1,28 +1,88 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-07T14:10:06.410Z",
-  "market_date_ny": "2026-12-07",
+  "generated_at_utc": "2026-12-08T14:00:25.392Z",
+  "market_date_ny": "2026-12-08",
   "source": "StockAnalysis.com (openbare premarket-pagina, geen brokerfeed)",
   "source_url": "https://stockanalysis.com/markets/premarket/",
   "status": "ok",
   "candidates": [
     {
-      "ticker": "BHF",
-      "name": "Brighthouse Financial, Inc.",
+      "ticker": "COGT",
+      "name": "Cogent Biosciences, Inc.",
       "direction": "SHORT-WATCH",
-      "gap_pct": -16.06,
-      "premarket_price": 36.75,
-      "premarket_volume": 307252,
-      "market_cap": 2520000000,
+      "gap_pct": -29.3,
+      "premarket_price": 27.2,
+      "premarket_volume": 1148172,
+      "market_cap": 6700000000,
       "tech": false,
-      "score": 58,
+      "score": 66,
       "signal": "WACHTEN",
       "spread_verified": false,
       "news_verified": false,
       "news": {
-        "headline": "Brighthouse Financial (BHF) Stock Chart - Stock Titan",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FODFJUm42WDFuc3czWm53TGhUUFozOWRQcU45WFdQVk1XZXBYMFV4d1VVam5kQ3czZnBlTTZFRFBsWHVucEFmZFhjaEFhWWM?oc=5",
-        "published_at_utc": "2026-12-07T06:33:18.000Z",
+        "headline": "Why Did COGT Stock Plunge 29% Overnight? - Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORDVBNFNhb0hUTEplTFdMZ0phcGJiOXVXd0lCUGFNbmM5MUZNbjVUYl9uUlFVWExXaUc5ODdtSnBudkh3SnVHcGFHZ0Y3cVRoQnRYb1VfNVRTWGpIbWZOel82aG1aTG9aemhUT2dhYkhIWXVSaDB6R1FEVHpwY1JtWHB3WnFoS3BtV0pjdHFlMWVTQ1FDeGt6T1VnVTQyV1Q2QWNIMUg1d1FlTWlzYU4xZG85NWU?oc=5",
+        "published_at_utc": "2026-12-08T04:41:00.000Z",
+        "verified": false
+      }
+    },
+    {
+      "ticker": "BKV",
+      "name": "BKV Corporation",
+      "direction": "LONG-WATCH",
+      "gap_pct": 14.95,
+      "premarket_price": 13.15,
+      "premarket_volume": 338213,
+      "market_cap": 1230000000,
+      "tech": false,
+      "score": 54,
+      "signal": "WACHTEN",
+      "spread_verified": false,
+      "news_verified": false,
+      "news": {
+        "headline": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zer - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPR0QzUjI1dGpDdkxxNXBYTURBWTEyRUNZUzJwb0NCcW9WN0l5M0xkV3UtbS1DTUFHUHgwNTBPWllCM3REcENhMFA2Q05BS29nSjFSUEc2Vk00ZnNFMzdnM3lEdmI1LVVESXZVbDh4anFab3VRZ3BVRUlrT0JpN0Vja01LZXdmOWFxeVZ6Z0p3YWxTYkFFOTNfdXFJMm1UalBnZXhkeG1kVW9vYjFXUmVSdkh1Z09NRVBxdTYxZUpOTHFHUVZ1dERFS1pyLUxRVVlLNVVlM2xsSDg0RFRsRnNmUEV6Y1h1blk4TGNXX19ReUJ5d2RmeWRNQkl0OFc1VUdJQ05qYVNJczBHM3lacXlSZUpIRHlfNmhNSkppdg?oc=5",
+        "published_at_utc": "2026-12-08T13:27:00.000Z",
+        "verified": false
+      }
+    },
+    {
+      "ticker": "ELRY",
+      "name": "Elroy Air, Inc.",
+      "direction": "SHORT-WATCH",
+      "gap_pct": -23.89,
+      "premarket_price": 5.29,
+      "premarket_volume": 56847,
+      "market_cap": 806790000,
+      "tech": false,
+      "score": 45,
+      "signal": "WACHTEN",
+      "spread_verified": false,
+      "news_verified": false,
+      "news": {
+        "headline": "Elroy Air (ELRY) stock price, news and earnings - Quantisnow",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hWHk5cGlvVXFocDFITHg1R1JBLTVkbHEtY2JjRUN6ZVoyaDVLMWR3aDFKX2RBczlMY3dGQVR6WERobTZMVEFBV19udXFzYlRK?oc=5",
+        "published_at_utc": "2026-12-06T15:19:20.000Z",
+        "verified": false
+      }
+    },
+    {
+      "ticker": "USNA",
+      "name": "USANA Health Sciences, Inc.",
+      "direction": "LONG-WATCH",
+      "gap_pct": 25.02,
+      "premarket_price": 18.94,
+      "premarket_volume": 147805,
+      "market_cap": 280100000,
+      "tech": false,
+      "score": 44,
+      "signal": "WACHTEN",
+      "spread_verified": false,
+      "news_verified": false,
+      "news": {
+        "headline": "United Natural Foods, Toll Brothers And 3 Stocks To Watch Heading Into Tuesday - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjgzNFB5djgwM0drMmRpa0ZpdF9UZXBTM3F5MGp6LXItZ1IzMXpDYTBzSktENTRVWWtRYzRTVUM4M045UVdpd0hzRmpiU3liUmFEcHVabDV0aWtQY0JzeU9DSk51UWRxNXF3SDNnbzFyMGJ4U0gxbU44QnRiZVZ2bElEWnFOelF1WXlYTWdhRHpNOFhqS1NqMzlmdmxTV09BUnNBTngxUm10YUhPZy1abXBFU1kzZDVCLVJVZS1UbFBIZzZZQ0hPWFpTeWJqdS05RFd1cXRVQnpmUQ?oc=5",
+        "published_at_utc": "2026-12-08T10:20:13.000Z",
         "verified": false
       }
     }
