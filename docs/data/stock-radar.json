@@ -1,88 +1,103 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-12-08T14:00:25.392Z",
-  "market_date_ny": "2026-12-08",
+  "generated_at_utc": "2026-12-09T14:07:23.057Z",
+  "market_date_ny": "2026-12-09",
   "source": "StockAnalysis.com (openbare premarket-pagina, geen brokerfeed)",
   "source_url": "https://stockanalysis.com/markets/premarket/",
   "status": "ok",
   "candidates": [
     {
-      "ticker": "COGT",
-      "name": "Cogent Biosciences, Inc.",
-      "direction": "SHORT-WATCH",
-      "gap_pct": -29.3,
-      "premarket_price": 27.2,
-      "premarket_volume": 1148172,
-      "market_cap": 6700000000,
-      "tech": false,
-      "score": 66,
-      "signal": "WACHTEN",
-      "spread_verified": false,
-      "news_verified": false,
-      "news": {
-        "headline": "Why Did COGT Stock Plunge 29% Overnight? - Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORDVBNFNhb0hUTEplTFdMZ0phcGJiOXVXd0lCUGFNbmM5MUZNbjVUYl9uUlFVWExXaUc5ODdtSnBudkh3SnVHcGFHZ0Y3cVRoQnRYb1VfNVRTWGpIbWZOel82aG1aTG9aemhUT2dhYkhIWXVSaDB6R1FEVHpwY1JtWHB3WnFoS3BtV0pjdHFlMWVTQ1FDeGt6T1VnVTQyV1Q2QWNIMUg1d1FlTWlzYU4xZG85NWU?oc=5",
-        "published_at_utc": "2026-12-08T04:41:00.000Z",
-        "verified": false
-      }
-    },
-    {
-      "ticker": "BKV",
-      "name": "BKV Corporation",
+      "ticker": "CHWY",
+      "name": "Chewy, Inc.",
       "direction": "LONG-WATCH",
-      "gap_pct": 14.95,
-      "premarket_price": 13.15,
-      "premarket_volume": 338213,
-      "market_cap": 1230000000,
+      "gap_pct": 20.27,
+      "premarket_price": 24.74,
+      "premarket_volume": 1564091,
+      "market_cap": 8270000000,
       "tech": false,
-      "score": 54,
+      "score": 67,
       "signal": "WACHTEN",
       "spread_verified": false,
       "news_verified": false,
-      "news": {
-        "headline": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zer - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPR0QzUjI1dGpDdkxxNXBYTURBWTEyRUNZUzJwb0NCcW9WN0l5M0xkV3UtbS1DTUFHUHgwNTBPWllCM3REcENhMFA2Q05BS29nSjFSUEc2Vk00ZnNFMzdnM3lEdmI1LVVESXZVbDh4anFab3VRZ3BVRUlrT0JpN0Vja01LZXdmOWFxeVZ6Z0p3YWxTYkFFOTNfdXFJMm1UalBnZXhkeG1kVW9vYjFXUmVSdkh1Z09NRVBxdTYxZUpOTHFHUVZ1dERFS1pyLUxRVVlLNVVlM2xsSDg0RFRsRnNmUEV6Y1h1blk4TGNXX19ReUJ5d2RmeWRNQkl0OFc1VUdJQ05qYVNJczBHM3lacXlSZUpIRHlfNmhNSkppdg?oc=5",
-        "published_at_utc": "2026-12-08T13:27:00.000Z",
-        "verified": false
-      }
+      "news": null
     },
     {
-      "ticker": "ELRY",
-      "name": "Elroy Air, Inc.",
-      "direction": "SHORT-WATCH",
-      "gap_pct": -23.89,
-      "premarket_price": 5.29,
-      "premarket_volume": 56847,
-      "market_cap": 806790000,
-      "tech": false,
-      "score": 45,
-      "signal": "WACHTEN",
-      "spread_verified": false,
-      "news_verified": false,
-      "news": {
-        "headline": "Elroy Air (ELRY) stock price, news and earnings - Quantisnow",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hWHk5cGlvVXFocDFITHg1R1JBLTVkbHEtY2JjRUN6ZVoyaDVLMWR3aDFKX2RBczlMY3dGQVR6WERobTZMVEFBV19udXFzYlRK?oc=5",
-        "published_at_utc": "2026-12-06T15:19:20.000Z",
-        "verified": false
-      }
-    },
-    {
-      "ticker": "USNA",
-      "name": "USANA Health Sciences, Inc.",
+      "ticker": "MOD",
+      "name": "Modexus Solutions, Inc.",
       "direction": "LONG-WATCH",
-      "gap_pct": 25.02,
-      "premarket_price": 18.94,
-      "premarket_volume": 147805,
-      "market_cap": 280100000,
+      "gap_pct": 23.64,
+      "premarket_price": 252.93,
+      "premarket_volume": 5149583,
+      "market_cap": 10880000000,
       "tech": false,
-      "score": 44,
+      "score": 64,
       "signal": "WACHTEN",
       "spread_verified": false,
       "news_verified": false,
       "news": {
-        "headline": "United Natural Foods, Toll Brothers And 3 Stocks To Watch Heading Into Tuesday - Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjgzNFB5djgwM0drMmRpa0ZpdF9UZXBTM3F5MGp6LXItZ1IzMXpDYTBzSktENTRVWWtRYzRTVUM4M045UVdpd0hzRmpiU3liUmFEcHVabDV0aWtQY0JzeU9DSk51UWRxNXF3SDNnbzFyMGJ4U0gxbU44QnRiZVZ2bElEWnFOelF1WXlYTWdhRHpNOFhqS1NqMzlmdmxTV09BUnNBTngxUm10YUhPZy1abXBFU1kzZDVCLVJVZS1UbFBIZzZZQ0hPWFpTeWJqdS05RFd1cXRVQnpmUQ?oc=5",
-        "published_at_utc": "2026-12-08T10:20:13.000Z",
+        "headline": "Modexus Solutions (MOD) Locks In $14.2 Billion Takeover Agreement - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzlseEhyLWw5YS1kRXFBdVdfX0VmS0JiQ1BIam9RcDRnTTdzdWxjQmdXM2NzYUtmQnJvRnczMXNzQXVnX3AzZWR2RllpLWFpdGYyZTg5SXFqak91QzJ0MHgzQjMxTHR3ZEplSzJZdmtuZTBrWkZaMFNJRFBkay1uRkswQ25BamhDN0pTN29udHBnSUFCWldYR0Z4Yw?oc=5",
+        "published_at_utc": "2026-12-09T05:39:00.000Z",
+        "verified": false
+      }
+    },
+    {
+      "ticker": "MBX",
+      "name": "MBX Biosciences, Inc.",
+      "direction": "LONG-WATCH",
+      "gap_pct": 32.93,
+      "premarket_price": 65.12,
+      "premarket_volume": 721315,
+      "market_cap": 2430000000,
+      "tech": false,
+      "score": 63,
+      "signal": "WACHTEN",
+      "spread_verified": false,
+      "news_verified": false,
+      "news": {
+        "headline": "MBX Biosciences, Inc. (MBX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XV20xRF9KNVhmbHJrN19kRG5wbU5NaWgtaWhVbmtLMTdtUVd6VG01b2EwbWlzYW9hNnY4SkhCWFN3SFh0aUFxeE53UE1jMXpa?oc=5",
+        "published_at_utc": "2026-12-08T21:33:02.000Z",
+        "verified": false
+      }
+    },
+    {
+      "ticker": "AVAV",
+      "name": "AeroVironment, Inc.",
+      "direction": "LONG-WATCH",
+      "gap_pct": 16.59,
+      "premarket_price": 122,
+      "premarket_volume": 202954,
+      "market_cap": 5300000000,
+      "tech": false,
+      "score": 53,
+      "signal": "WACHTEN",
+      "spread_verified": false,
+      "news_verified": false,
+      "news": {
+        "headline": "What AeroVironment (AVAV) Said on Its Q2 Earnings Call - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbERQc0lqWXhybW9yanB4YW1xdGp6OXdydTRDcTZJeFFaR091a1oyRF91dHRMek9yZFlIdlZkem1iWmJiZV9LR1A2c2FQSnhVZ1JJUUdZbEhGaTd3UDZXUjN5R3B6XzhZVE1sbFNwNm9XdVhjTFVCR0Y1dmVuSzBxa1VqMEl5WUl3SzcyQjhOSm5FMjN4X1J0dzhJY1IwOEptY3c?oc=5",
+        "published_at_utc": "2026-12-09T01:13:00.000Z",
+        "verified": false
+      }
+    },
+    {
+      "ticker": "PLAB",
+      "name": "Photronics, Inc.",
+      "direction": "SHORT-WATCH",
+      "gap_pct": -19.37,
+      "premarket_price": 20.4,
+      "premarket_volume": 264365,
+      "market_cap": 1490000000,
+      "tech": false,
+      "score": 52,
+      "signal": "WACHTEN",
+      "spread_verified": false,
+      "news_verified": false,
+      "news": {
+        "headline": "Photronics (PLAB) Q4 Earnings and Revenues Top Estimates - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGdzSXNqNURnNUt5RXFuY1JNTjVsV1FXUlF4bWN6TEhzODlUX0M5ZVp4WERtLThRNk56VW1YdE1jOVgzZTJoc3RZQjF2Qno3dTd6YUR0NnBJRUdUWW55d0NzZG4xOHo4WjN4NXQyUnpRczl5Vnd2SmxJb2Y5cEVjTXV2VUFIV0ltQ0hoOEtmWnhBYnRKWWZ1WkJVdmtJaGNFdGJB?oc=5",
+        "published_at_utc": "2026-12-09T12:10:02.000Z",
         "verified": false
       }
     }
