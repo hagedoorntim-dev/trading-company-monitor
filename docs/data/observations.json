@@ -209,8 +209,10 @@
     "m5trend": "MIXED",
     "h1trend": "MIXED",
     "reason": "5m en 1h geven geen eensgezinde trend",
-    "state": "pending",
-    "evaluation": null,
+    "state": "no_data",
+    "evaluation": {
+      "note": "Geen geldige afgesloten 5-minutenkaars binnen het evaluatievenster; niet meegerekend."
+    },
     "disclaimer": "Prospectieve OHLC-koersmeting; geen BID/ASK-trade of netto-P&L."
   }
 ]
